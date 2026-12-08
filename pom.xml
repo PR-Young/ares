@@ -6,13 +6,13 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.ares</groupId>
     <artifactId>ares</artifactId>
     <packaging>pom</packaging>
-    <version>7.0.0</version>
+    <version>7.0.1</version>
     <description>my first springboot project</description>
 
     <modules>
@@ -59,7 +59,7 @@
         <durid.version>1.2.28</durid.version>
         <springdoc.version>3.2.0</springdoc.version>
         <guava.version>33.7.2-jre</guava.version>
-        <jasypt.version>4.0.4</jasypt.version>
+        <jasypt.version>5.0.0</jasypt.version>
         <mapstruct-plus.version>1.5.3</mapstruct-plus.version>
     </properties>
 
