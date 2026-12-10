@@ -25,11 +25,9 @@ spring:
         instance:
           name: ${spring.application.name}
           service-base-url: http://localhost:${server.port}
-        monitor:
-          period: 100000
-          status-lifetime: 100000
-          connect-timeout: 100000
-          read-timeout: 100000
+        period: 100000
+        connect-timeout: 100000
+        read-timeout: 100000
 
 mybatis:
   mapper-locations: classpath*:mapping/**/*.xml
@@ -56,17 +54,11 @@ path:
 
 management:
   health:
-    neo4j:
-      enabled: false
-    rabbit:
-      enabled: false
     elasticsearch:
       enabled: false
   endpoint:
     health:
       show-details: always
-    logfile:
-      enabled: true
   endpoints:
     web:
       exposure:
